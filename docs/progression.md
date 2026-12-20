@@ -1,6 +1,10 @@
+# V0.5 • Ascension
+
+[Notes de réalisation et sources](rose_v05.md). En attente de validation.
+
 # V0.4 • Pierre et lumière
 
-En attente de validation. La caméra 05 garde le cadrage de la V0.3. La lumière rasante et les ombres bleutées mettent en relief les six voussures. Une texture procédurale simule les coulures. La collection 09 réunit 27 figures drapées et deux gargouilles. Les caméras 07 et 08 isolent la sculpture et les losanges sertis de plomb.
+Validée par Rémi. La caméra 05 garde le cadrage de la V0.3. La lumière rasante et les ombres bleutées mettent en relief les six voussures. Une texture procédurale simule les coulures. La collection 09 réunit 27 figures drapées et deux gargouilles. Les caméras 07 et 08 isolent la sculpture et les losanges sertis de plomb.
 
 Les personnages, les gargouilles, leur implantation et les motifs des verrières sont interprétés librement. Le verre utilise une émission colorée simplifiée. La façade reste une maquette, sans relevé de terrain. Le comparatif vidéo est un montage de rendus fixes.
 

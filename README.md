@@ -3,13 +3,21 @@
 
 Projet indépendant de court-métrage architectural, conçu entièrement dans un environnement cloud. Le sujet est la cathédrale Saint-Étienne de Metz, connue pour ses verrières et sa pierre de Jaumont.
 
+## V0.5 • Ascension
+
+![La rose occidentale de Metz](outputs/v05/rose.jpg)
+
+[Même cadrage en V0.4](outputs/v05/avant.jpg) · [Façade](outputs/v05/facade.jpg) · [Statuaire](outputs/v05/statues.jpg) · [Sources messines et calcul du travelling](docs/rose_v05.md)
+
+La caméra 09 monte du portail à la grande rose en quatre secondes. Le dessin des verrières reste une interprétation. Version en attente de validation.
+
 ## V0.4 • Pierre et lumière
 
 ![Portail sous le soleil rasant](outputs/v04/detail.jpg)
 
 [Avant](outputs/v03/detail.jpg) · [Après](outputs/v04/detail.jpg) · [Gargouille](outputs/v04/sculpture.jpg) · [Verrière](outputs/v04/vitrail.jpg)
 
-Étude en attente de validation. Les sculptures et verrières sont des créations originales. [Notes et reproduction](docs/progression.md)
+Étude validée pour la suite du prototype. Les sculptures et verrières sont des créations originales. [Notes et reproduction](docs/progression.md)
 
 ## V0.3 • Étude du portail occidental
 
