@@ -1,0 +1,24 @@
+{
+  "repere_geographique_approximatif": [
+    6.1755555555555555,
+    49.12027777777778
+  ],
+  "projection": "EPSG:2154",
+  "centre_m": [
+    931761,
+    6895824
+  ],
+  "emprise_recherche_m": [
+    931611,
+    6895674,
+    931911,
+    6895974
+  ],
+  "coins_nord_ouest_km": [
+    [
+      931,
+      6896
+    ]
+  ],
+  "nuage_charge": false
+}

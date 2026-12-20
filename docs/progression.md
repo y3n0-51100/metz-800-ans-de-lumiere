@@ -1,6 +1,10 @@
+# V0.6 • Les tours de Metz
+
+[Étude des deux tours et emprise LiDAR indicative](tours_v06.md). En attente de validation.
+
 # V0.5 • Ascension
 
-[Notes de réalisation et sources](rose_v05.md). En attente de validation.
+[Notes de réalisation et sources](rose_v05.md). Validée par Rémi.
 
 # V0.4 • Pierre et lumière
 
