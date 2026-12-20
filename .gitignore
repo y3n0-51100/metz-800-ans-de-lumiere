@@ -2,3 +2,6 @@ __pycache__/
 *.blend1
 outputs/frames/
 outputs/*.log
+outputs/v02/*.blend
+outputs/v02/*.png
+outputs/v02/*.log

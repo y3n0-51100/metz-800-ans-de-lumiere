@@ -1,0 +1,32 @@
+{
+  "objects": 101,
+  "vertices": 727595,
+  "faces": 526807,
+  "blender": "4.3.2",
+  "camera_renders": {
+    "exterieur": {
+      "seconds": 24.74,
+      "width": 1280,
+      "height": 800,
+      "samples": 48
+    },
+    "nef": {
+      "seconds": 60.9,
+      "width": 1152,
+      "height": 720,
+      "samples": 48
+    },
+    "portail": {
+      "seconds": 9.11,
+      "width": 1000,
+      "height": 625,
+      "samples": 32
+    },
+    "chevet": {
+      "seconds": 11.74,
+      "width": 1000,
+      "height": 625,
+      "samples": 32
+    }
+  }
+}

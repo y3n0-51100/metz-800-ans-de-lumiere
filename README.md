@@ -3,6 +3,26 @@
 
 Projet indépendant de court-métrage architectural, conçu entièrement dans un environnement cloud. Le sujet est la cathédrale Saint-Étienne de Metz, connue pour ses verrières et sa pierre de Jaumont.
 
+## V0.2 — Architecture et lumière (en développement)
+
+Un modèle 3D enrichi de l'état actuel, comprenant une nef intérieure visitable, des voûtes, des verrières géométriques originales et une toiture de cuivre patiné. Quatre études de caméra rendues avec Cycles CPU. Les détails et l'implantation restent interprétés : ce n'est pas une restitution patrimoniale mesurée.
+
+| Vue extérieure | La nef |
+|---|---|
+| ![Vue de la cathédrale](outputs/v02/exterieur.jpg) | ![Étude de la nef](outputs/v02/nef.jpg) |
+
+[Façade occidentale](outputs/v02/portail.jpg) · [Chevet](outputs/v02/chevet.jpg) · [Sources et limites](docs/architecture_v02.md) · [Métriques](outputs/v02/metrics.json)
+
+### Générer Blender et les rendus V0.2
+
+```sh
+blender -b -t 8 --python src/build_v02.py
+blender -b -t 2 --python src/check_v02.py
+blender -b -t 8 --python src/render_view_v02.py -- nef # facultatif : recalculer une seule vue
+```
+
+Le fichier natif et les images PNG haute qualité sont conservés dans le livrable V0.2 de Rémi. Le dépôt contient le générateur intégral et les aperçus JPEG légers. La V0.1 reste intacte ci-dessous.
+
 ## V0.1 — preuve de faisabilité
 - Géométrie procédurale originale (Blender 4.3.2, Python, Cycles CPU).
 - Nef, bas-côtés, deux tours latérales, contreforts, arcs-boutants, transept, chevet, toiture, rosaces et contexte urbain stylisé.
