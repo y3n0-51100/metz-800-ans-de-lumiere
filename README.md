@@ -3,6 +3,14 @@
 
 Projet indépendant de court-métrage architectural, conçu entièrement dans un environnement cloud. Le sujet est la cathédrale Saint-Étienne de Metz, connue pour ses verrières et sa pierre de Jaumont.
 
+## V0.3 • Étude du portail occidental
+
+![Portail occidental dans Blender](outputs/v03/detail.jpg)
+
+[Façade V0.2](outputs/v02/portail.jpg) · [Même vue en V0.3](outputs/v03/portail.jpg) · [Gros plan](outputs/v03/pierre.jpg) · [Sources, limites et reproduction](docs/progression.md)
+
+Étude en attente de validation. Les sculptures et les dimensions restent approximatives.
+
 ## V0.2 — Architecture et lumière (en développement)
 
 Un modèle 3D enrichi de l'état actuel, comprenant une nef intérieure visitable, des voûtes, des verrières géométriques originales et une toiture de cuivre patiné. Quatre études de caméra rendues avec Cycles CPU. Les détails et l'implantation restent interprétés : ce n'est pas une restitution patrimoniale mesurée.
