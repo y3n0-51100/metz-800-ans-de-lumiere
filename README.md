@@ -3,13 +3,21 @@
 
 Projet indépendant de court-métrage architectural, conçu entièrement dans un environnement cloud. Le sujet est la cathédrale Saint-Étienne de Metz, connue pour ses verrières et sa pierre de Jaumont.
 
+## V0.4 • Pierre et lumière
+
+![Portail sous le soleil rasant](outputs/v04/detail.jpg)
+
+[Avant](outputs/v03/detail.jpg) · [Après](outputs/v04/detail.jpg) · [Gargouille](outputs/v04/sculpture.jpg) · [Verrière](outputs/v04/vitrail.jpg)
+
+Étude en attente de validation. Les sculptures et verrières sont des créations originales. [Notes et reproduction](docs/progression.md)
+
 ## V0.3 • Étude du portail occidental
 
 ![Portail occidental dans Blender](outputs/v03/detail.jpg)
 
 [Façade V0.2](outputs/v02/portail.jpg) · [Même vue en V0.3](outputs/v03/portail.jpg) · [Gros plan](outputs/v03/pierre.jpg) · [Sources, limites et reproduction](docs/progression.md)
 
-Étude en attente de validation. Les sculptures et les dimensions restent approximatives.
+Étude validée pour la suite du prototype. Les sculptures et les dimensions restent approximatives.
 
 ## V0.2 — Architecture et lumière (en développement)
 

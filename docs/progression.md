@@ -1,6 +1,21 @@
+# V0.4 • Pierre et lumière
+
+En attente de validation. La caméra 05 garde le cadrage de la V0.3. La lumière rasante et les ombres bleutées mettent en relief les six voussures. Une texture procédurale simule les coulures. La collection 09 réunit 27 figures drapées et deux gargouilles. Les caméras 07 et 08 isolent la sculpture et les losanges sertis de plomb.
+
+Les personnages, les gargouilles, leur implantation et les motifs des verrières sont interprétés librement. Le verre utilise une émission colorée simplifiée. La façade reste une maquette, sans relevé de terrain. Le comparatif vidéo est un montage de rendus fixes.
+
+## Reproduire avec Blender 4.3.2
+
+```sh
+blender -b -t 8 --python-exit-code 1 -P src/build_v04.py
+blender -b -t 2 --python-exit-code 1 -P src/check_v04.py
+```
+
+Le contrôle rouvre la scène et vérifie notamment les huit caméras, les neuf collections et les matériaux des verrières. Les 774 766 faces sont comptées avant application des modificateurs.
+
 # V0.3 • Portail occidental
 
-**En attente de validation de Rémi.** Toute version suivante et toute fusion sur main nécessitent chacune un accord explicite.
+**Validée par Rémi.** Toute version suivante et toute fusion sur main nécessitent chacune un accord explicite.
 
 ## Voir les changements
 
